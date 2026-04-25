@@ -1,63 +1,64 @@
-# Awesome DESIGN.md
+# awesome-design-md
 
-A curated collection of `DESIGN.md` files inspired by public, developer-focused, product, design and consumer websites.
+![类型](https://img.shields.io/badge/%E7%B1%BB%E5%9E%8B-%E8%AE%BE%E8%AE%A1%E8%B5%84%E6%BA%90-8b5cf6)
+![技术栈](https://img.shields.io/badge/%E6%A0%BC%E5%BC%8F-Markdown%20%2B%20HTML%20Preview-0f766e)
+![状态](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-%E8%B5%84%E6%BA%90%E9%9B%86-16a34a)
+![README](https://img.shields.io/badge/README-%E4%B8%AD%E6%96%87-111827)
 
-`DESIGN.md` is a plain Markdown design-system document that AI coding and design agents can read before generating UI. Each entry in this repository captures the visual language of a site in a format that is easy to copy into another project.
+面向 AI 编程与设计代理的 `DESIGN.md` 资源集合，收录公开网站视觉语言的 Markdown 化设计参考。
 
-## Overview
+## 仓库定位
 
-The repository contains 50+ design-system references under `design-md/`. Each site folder includes the agent-readable design document plus browser previews that show the palette, typography, components and surface treatment described by the file.
+- 分类：设计资源 / AI UI 参考 / `DESIGN.md` 集合。
+- 服务对象：需要给 AI 代理提供品牌风格、配色、排版、组件和布局参考的产品、前端和设计工作流。
+- 使用边界：这些文件不是官方品牌设计系统，而是根据公开可见网站整理出的实用参考。
 
-These files are not official brand design systems. They are practical references extracted from publicly visible websites to help AI agents produce more consistent UI.
+## 内容概览
 
-## What Is Inside
+每个站点目录通常包含：
 
-Each design folder typically contains:
-
-| File | Purpose |
+| 文件 | 说明 |
 | --- | --- |
-| `DESIGN.md` | Design-system reference for AI agents |
-| `README.md` | Short entry-specific overview |
-| `preview.html` | Light-mode token and component preview |
-| `preview-dark.html` | Dark-mode token and component preview |
+| `DESIGN.md` | 面向 AI 代理的设计系统参考 |
+| `README.md` | 单个条目的简短说明 |
+| `preview.html` | 浅色模式预览 |
+| `preview-dark.html` | 深色模式预览 |
 
-The `DESIGN.md` files usually cover:
+`DESIGN.md` 通常覆盖：
 
-- Visual theme and atmosphere
-- Color palette and semantic roles
-- Typography rules
-- Component styling
-- Layout principles
-- Depth, elevation and surface behavior
-- Do's and don'ts
-- Responsive behavior
-- Agent prompt guidance
+- 视觉主题与整体氛围。
+- 色彩、语义色和表面层级。
+- 字体、字号、行高和排版规则。
+- 组件样式、按钮、卡片、导航和表单。
+- 布局原则、间距、密度和响应式行为。
+- 阴影、边框、深度和动效倾向。
+- 给 AI 代理的提示词建议和禁忌。
 
-## How to Use
+## 使用方式
 
-1. Choose a folder in `design-md/`.
-2. Copy that folder's `DESIGN.md` into your project.
-3. Ask your AI agent to use it as the visual reference for the UI you are building.
+1. 在 `design-md/` 中选择一个站点目录。
+2. 将该目录的 `DESIGN.md` 复制到目标项目。
+3. 在给 AI 代理的任务中明确要求使用该文件作为视觉参考。
 
-Example:
+示例：
 
 ```text
 Use DESIGN.md as the visual reference for this dashboard. Build the page with the same typography, color roles, component density and spacing rules.
 ```
 
-## Collection
+## 资源分类
 
-The collection is organized by source site. Examples include:
+仓库按来源网站组织。当前集合覆盖的类型包括：
 
-- AI and machine learning: `claude`, `cohere`, `elevenlabs`, `mistral.ai`, `ollama`, `replicate`, `together.ai`, `x.ai`
-- Developer tools and platforms: `cursor`, `expo`, `linear.app`, `mintlify`, `posthog`, `raycast`, `sentry`, `supabase`, `vercel`, `warp`
-- Infrastructure and cloud: `clickhouse`, `hashicorp`, `mongodb`, `sanity`, `stripe`
-- Design and productivity: `airtable`, `cal`, `figma`, `framer`, `miro`, `notion`, `pinterest`, `webflow`
-- Fintech, crypto and consumer brands: `coinbase`, `kraken`, `revolut`, `wise`, `airbnb`, `apple`, `bmw`, `ibm`, `nvidia`, `spotify`, `uber`
+- AI 与机器学习：`claude`、`cohere`、`elevenlabs`、`mistral.ai`、`ollama`、`replicate`、`together.ai`、`x.ai`。
+- 开发者工具与平台：`cursor`、`expo`、`linear.app`、`mintlify`、`posthog`、`raycast`、`sentry`、`supabase`、`vercel`、`warp`。
+- 基础设施与云服务：`clickhouse`、`hashicorp`、`mongodb`、`sanity`、`stripe`。
+- 设计与生产力：`airtable`、`cal`、`figma`、`framer`、`miro`、`notion`、`pinterest`、`webflow`。
+- 金融、消费与品牌：`coinbase`、`kraken`、`revolut`、`wise`、`airbnb`、`apple`、`bmw`、`ibm`、`nvidia`、`spotify`、`uber`。
 
-Browse the full set in [`design-md/`](design-md/).
+完整内容请浏览 `design-md/`。
 
-## Project Structure
+## 项目结构
 
 ```text
 .
@@ -72,19 +73,18 @@ Browse the full set in [`design-md/`](design-md/).
 └── README.md
 ```
 
-## Contributing
+## 贡献说明
 
-See [`CONTRIBUTING.md`](CONTRIBUTING.md) for contribution guidelines.
+贡献前请阅读 `CONTRIBUTING.md`。简要流程：
 
-In short:
+1. 新增或大幅调整设计参考前先开 issue 说明目标网站与修改范围。
+2. 对照公开网站检查现有 `DESIGN.md`。
+3. 修正错误色值、缺失 token 或不清晰的描述。
+4. 如果 token 变化会影响示例，请同步更新 `preview.html` 和 `preview-dark.html`。
+5. 提交 PR 时说明修改前后的依据。
 
-- Open an issue before requesting or changing a design reference.
-- For improvements, compare the current `DESIGN.md` against the live public site.
-- Update previews when changed tokens affect the rendered examples.
-- Open a PR with the before/after rationale.
+## 许可证与声明
 
-## License
+本仓库使用 MIT License，详见 `LICENSE`。
 
-MIT License. See [`LICENSE`](LICENSE).
-
-All design references are provided as-is without warranty. The extracted tokens and descriptions represent publicly visible CSS values and design behavior; this repository does not claim ownership of any site's visual identity.
+所有设计参考均按现状提供，不声明拥有任何站点的视觉身份。提取的 token 和描述仅代表公开可见 CSS 值与设计行为。
